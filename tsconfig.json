@@ -28,7 +28,11 @@
     "**/*.tsx",
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
-    "**/*.mts"
+    "**/*.mts",
+    "lib/utils.js",
+    "app/page.js",
+    "app/layout.js",
+    "next.config.js"
   ],
   "exclude": ["node_modules"]
 }
